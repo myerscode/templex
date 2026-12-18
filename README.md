@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/templex-banner-dark.png">
+  <img alt="templex" src="art/templex-banner-light.png">
+</picture>
+
 # Templex
 
 > A lightweight, regex based template rendering engine for PHP
