@@ -3,10 +3,6 @@
   <img alt="templex" src="art/templex-banner-light.png">
 </picture>
 
-# Templex
-
-> A lightweight, regex based template rendering engine for PHP
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/templex/v/stable)](https://packagist.org/packages/myerscode/templex)
 [![Total Downloads](https://poser.pugx.org/myerscode/templex/downloads)](https://packagist.org/packages/myerscode/templex)
 [![PHP Version Require](http://poser.pugx.org/myerscode/templex/require/php)](https://packagist.org/packages/myerscode/templex)
